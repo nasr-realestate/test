@@ -1,0 +1,12 @@
+{
+  "name": "elterna-family-gallery",
+  "private": true,
+  "version": "1.0.0",
+  "description": "عيلتنا — صفحة صور عائلية مع خلفية SQLite وتحديثات فورية",
+  "scripts": {
+    "start": "node --experimental-sqlite server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
