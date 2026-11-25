@@ -17,6 +17,8 @@ button, a { font:inherit; }
 .brand { display:inline-flex; align-items:center; gap:7px; border:0; background:transparent; color:#fff6e8; font-weight:800; font-size:1.05rem; text-decoration:none; }
 .brand-heart { color:#ff8e7d; font-size:1.1rem; }
 .round-btn { width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.3); background:rgba(255,255,255,.12); color:#fff6e8; display:grid; place-items:center; backdrop-filter:blur(8px); }
+.answer-count { min-width:26px; height:26px; padding:0 7px; border-radius:20px; background:#ff8e7d; color:#2b120c; font-size:.7rem; font-weight:800; display:grid; place-items:center; border:1px solid rgba(255,255,255,.45); }
+.answer-count[hidden] { display:none; }
 
 /* الرئيسية */
 .home { position:relative; min-height:100svh; overflow:hidden; background:radial-gradient(circle at 20% 15%,#6b3d29,transparent 45%),radial-gradient(circle at 85% 75%,#234a3d,transparent 45%),linear-gradient(150deg,#241812,#100f0d); }

@@ -39,8 +39,11 @@
     { key: 'later', emoji: '🤔', label: 'لسه مش عارف' },
   ];
   const STORE = 'network-family-photos.v1';
+  const CLIENT = Math.random().toString(36).slice(2);
   let picks = {};
   try { picks = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (_) { picks = {}; }
+  let apiOk = false;
+  const answers = new Map();
 
   const $ = (s, root = document) => root.querySelector(s);
   const app = $('#app');
@@ -49,6 +52,49 @@
 
   function save() {
     try { localStorage.setItem(STORE, JSON.stringify(picks)); } catch (_) { /* لا بأس */ }
+  }
+
+  function updateCount() {
+    const badge = $('#answerCount');
+    if (!badge) return;
+    badge.textContent = String(answers.size);
+    badge.hidden = answers.size === 0;
+  }
+
+  async function postAnswer(key, choice) {
+    if (!apiOk) return;
+    const split = key.indexOf('-');
+    const person = key.slice(0, split);
+    const item = key.slice(split + 1);
+    try {
+      await fetch('/api/answer', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ person, item, choice, client: CLIENT }),
+      });
+    } catch (_) { /* لو الخادم مش متاح، الإجابة تفضل محلية */ }
+  }
+
+  function initApi() {
+    fetch('/api/answers', { cache: 'no-store' })
+      .then((r) => r.ok ? r.json() : Promise.reject())
+      .then((rows) => {
+        apiOk = true;
+        rows.forEach((a) => answers.set(`${a.person}|${a.item}`, a));
+        updateCount();
+        const stream = new EventSource('/api/stream');
+        stream.onmessage = (event) => {
+          let data;
+          try { data = JSON.parse(event.data); } catch (_) { return; }
+          if (!data || data.type !== 'answer' || data.client === CLIENT) return;
+          answers.set(`${data.person}|${data.item}`, data);
+          updateCount();
+          const name = personById(data.person)?.name || data.person;
+          const label = CHIPS.find((c) => c.key === data.choice)?.label || '';
+          toast(`${name} أجاب: ${label} ${CHIPS.find((c) => c.key === data.choice)?.emoji || ''}`);
+        };
+      })
+      .catch(() => { apiOk = false; });
   }
 
   function chipsHtml(key) {
@@ -144,6 +190,7 @@
       });
       picks[chip.dataset.key] = chip.dataset.chip;
       save();
+      postAnswer(chip.dataset.key, chip.dataset.chip);
       const bubble = document.createElement('span');
       bubble.className = 'pop';
       bubble.textContent = chip.querySelector('span').textContent;
@@ -165,4 +212,5 @@
 
   window.addEventListener('hashchange', render);
   render();
+  initApi();
 })();
