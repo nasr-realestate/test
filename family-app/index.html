@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12241f">
+  <meta name="description" content="لَمّة — تجربة عائلية عربية على الهاتف. رابط واحد، ولكل واحد صوته وحدوده.">
+  <title>لَمّة · بيتنا اللي بيجمعنا</title>
+  <link rel="preload" href="fonts/cairo-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطّي إلى المحتوى</a>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11.2 12 4l8.5 7.2M5.5 9.7V20h13V9.7M9.7 20v-5.8h4.6V20"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5c0 4-3.6 7.2-8 7.2-1 0-2-.2-2.9-.5L4 20l1.5-3.6A7 7 0 0 1 4 11.5C4 7.5 7.6 4.3 12 4.3s8 3.2 8 7.2Z"/><path d="M8.8 11.6h6.4M8.8 14.2h4"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><path d="m4 6 1.2 1.2L7.3 5M4 11.5l1.2 1.2 1.3-1.3M4 17l1.2 1.2 1.3-1.3"/></symbol>
+    <symbol id="i-council" viewBox="0 0 24 24"><circle cx="12" cy="6.6" r="2.6"/><circle cx="5.3" cy="10.4" r="2.1"/><circle cx="18.7" cy="10.4" r="2.1"/><path d="M7.4 20v-4.2c0-2.6 2-4.5 4.6-4.5s4.6 1.9 4.6 4.5V20M3.2 20v-2.2c0-1.5.9-2.6 2.1-3M20.8 20v-2.2c0-1.5-.9-2.6-2.1-3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.6-4.5-7.6-9.7A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 7.6 2.9C19.6 15.5 12 20 12 20Z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.2"/><circle cx="6" cy="12" r="2.2"/><circle cx="18" cy="18.5" r="2.2"/><path d="m8 10.9 8-4.2M8 13.1l8 4.2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.3"/><path d="M15.5 5.5A2 2 0 0 0 13.5 4H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 1.5 1.9"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 10.8V16.5M12 7.9h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.2 2"/></symbol>
+    <symbol id="i-object" viewBox="0 0 24 24"><path d="M20 11.5c0 4-3.6 7.2-8 7.2-1 0-2-.2-2.9-.5L4 20l1.5-3.6A7 7 0 0 1 4 11.5C4 7.5 7.6 4.3 12 4.3s8 3.2 8 7.2Z"/><path d="M12 8v4.4M12 14.8h.01"/></symbol>
+    <symbol id="i-pass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M8.4 15.6 15.6 8.4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM18.8 16.2l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4.5V10h-5.5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.8a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7L11 7.1M14 10.2a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 1 0 5.7 5.7l1.6-1.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.4"/><path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.8 12S6.3 6.6 12 6.6 21.2 12 21.2 12 17.7 17.4 12 17.4 2.8 12 2.8 12Z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M4 4l16 16M9.6 7.1A9.6 9.6 0 0 1 12 6.6c5.7 0 9.2 5.4 9.2 5.4a16 16 0 0 1-2.6 3.3M6.4 8.7A15.7 15.7 0 0 0 2.8 12S6.3 17.4 12 17.4c.8 0 1.6-.1 2.3-.3"/><path d="M10 10a2.8 2.8 0 0 0 4 4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 5 8.2 5 14.5A5.5 5.5 0 0 0 10.5 20C16.8 20 20 14 20 4Z"/><path d="M4 20c3-5 6.5-8.5 11-11"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="m12 7.3 4 2.9-1.5 4.8H9.5L8 10.2l4-2.9ZM12 3.4v3.9M20.4 10.2l-4 2.9M15.9 18.8 14.5 15M8.1 18.8l1.4-3.8M3.6 10.2l4 2.9"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3.5 7.4 7.4 11l4.6-6 4.6 6 3.9-3.6-1.7 10.2H5.2L3.5 7.4Z"/><path d="M5.4 20.2h13.2"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><circle cx="12" cy="14.7" r="5"/><path d="M8.4 10.3 6 3.8h4l2 4.3M15.6 10.3 18 3.8h-4M12 12.3l.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3.9-1.9Z"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 11.5a8 8 0 1 1 1.7 6M4 5.5v6h6"/></symbol>
+  </svg>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="لَمّة — للبداية">
+      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <span class="brand-text">لَمّة<span class="brand-dot">.</span></span>
+    </a>
+    <div class="topbar-actions">
+      <span class="demo-chip">تجربة</span>
+      <button class="icon-btn" type="button" data-action="share" aria-label="مشاركة الرابط" title="مشاركة الرابط">
+        <svg class="icon"><use href="#i-share"></use></svg>
+      </button>
+      <button class="icon-btn" type="button" data-action="open-info" aria-label="الخصوصية والقرارات" title="الخصوصية والقرارات">
+        <svg class="icon"><use href="#i-info"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 360 350" role="presentation" class="house-art">
+            <defs>
+              <linearGradient id="archLight" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f9d88a"/><stop offset="1" stop-color="#e89a63"/>
+              </linearGradient>
+              <linearGradient id="archInside" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff3d2"/><stop offset="1" stop-color="#f3bf88"/>
+              </linearGradient>
+              <radialGradient id="lampGlow"><stop offset="0" stop-color="#ffe6ab" stop-opacity=".85"/><stop offset="1" stop-color="#ffe6ab" stop-opacity="0"/></radialGradient>
+            </defs>
+            <ellipse class="art-shadow" cx="180" cy="322" rx="116" ry="14"/>
+            <path class="art-arch" d="M58 310V150a122 122 0 0 1 244 0v160Z" fill="url(#archLight)"/>
+            <path d="M74 310V152a106 106 0 0 1 212 0v158Z" fill="url(#archInside)"/>
+            <circle class="art-lamp-glow" cx="180" cy="160" r="94" fill="url(#lampGlow)"/>
+            <path class="art-string" d="M46 86q134 76 268 0" fill="none" stroke="#f6d896" stroke-width="2"/>
+            <g class="art-lights">
+              <circle cx="76" cy="100" r="5"/><circle cx="116" cy="120" r="5"/><circle cx="158" cy="131" r="5"/>
+              <circle cx="202" cy="131" r="5"/><circle cx="244" cy="120" r="5"/><circle cx="284" cy="100" r="5"/>
+            </g>
+            <g class="art-people">
+              <path class="body body-a" d="M116 310v-55a20 20 0 0 1 40 0v55Z" fill="#357463"/>
+              <circle class="head head-a" cx="136" cy="234" r="18" fill="#ffe0bc"/>
+              <path class="body body-b" d="M163 310v-66a21 21 0 0 1 42 0v66Z" fill="#c66c4b"/>
+              <circle class="head head-b" cx="184" cy="222" r="19" fill="#ffdfba"/>
+              <path class="body body-c" d="M211 310v-53a20 20 0 0 1 40 0v53Z" fill="#8b5c62"/>
+              <circle class="head head-c" cx="231" cy="236" r="17" fill="#ffe0bc"/>
+            </g>
+            <g class="art-ball"><circle cx="94" cy="272" r="17" fill="#fff8ec"/><path d="m94 261 9 7-3.5 11h-11L85 268l9-7Z" fill="#4e8b74"/></g>
+            <g class="art-crown"><path d="m263 270 6 7 9-9-1 15h-14l-1-15 9 9 6-7-14-5Z" fill="#f2bf58" transform="translate(0 -6) scale(.9) translate(6 8)"/></g>
+            <g class="art-plant" stroke="#4e8b74" stroke-width="3" fill="none"><path d="M31 310v-46M31 282c-12-2-17-12-15-23 12 0 18 8 15 23ZM31 292c12-3 18-12 16-23-12 0-19 8-16 23Z"/></g>
+            <path d="M50 310h260" stroke="#f5dcae" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> بيتنا على واتساب</p>
+          <h1>لَمّة<span class="title-dot" aria-hidden="true"></span></h1>
+          <p class="hero-lead">رابط واحد يفتح بيتنا.<br>ولكل واحد فيه صوته وحدوده.</p>
+          <p class="hero-note">اسأل، شارك، اعتذر، ووافق بحرية. من غير أوراق، ولا ترتيب، ولا حد بيقرّر عن غيره.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-goto="people">ابدأ بصوتك <svg class="icon"><use href="#i-arrow"></use></svg></button>
+            <button class="btn btn-ghost" type="button" data-action="share"><svg class="icon"><use href="#i-share"></use></svg> شارك الرابط</button>
+          </div>
+          <p class="hero-fine"><span class="fine-star">✦</span> بيانات تجريبية بأسماء توضيحية · لا تسجيل · لا رسائل تلقائية</p>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <div class="truth-strip">
+      <svg class="icon"><use href="#i-info"></use></svg>
+      <p><strong>خلينا واضحين:</strong> النموذج ده بيحفظ اختياراتك على جهازك بس. لحد ما نجهّز دخول خاص وخلفية، مفيش موافقات حقيقية ولا مزامنة بين الأجهزة.</p>
+      <button type="button" class="text-btn" data-action="open-info">التفاصيل</button>
+    </div>
+
+    <section class="section people-section" id="people">
+      <div class="section-head">
+        <span class="section-num">00</span>
+        <div><p class="kicker">قبل ما تدخل</p><h2>مين بيتكلّم دلوقتي؟</h2><p class="section-sub">اختر شخصية تجريبية عشان تشوف الصفحة بعينها. التبديل هنا <strong>معاينة</strong> مش تسجيل دخول.</p></div>
+      </div>
+      <div class="persona-strip" id="personaStrip" role="group" aria-label="اختيار الشخصية التجريبية"></div>
+      <p class="micro-note" id="personaNote" aria-live="polite"></p>
+    </section>
+
+    <section class="section" id="voices">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <div><p class="kicker">أسئلة صغيرة</p><h2>إيه اللي في بالك؟</h2><p class="section-sub">الإجابة اختيارية. تقدر تختار تظهر للعيلة، تخبيها، أو ببساطة تؤجّل الرد.</p></div>
+      </div>
+      <div class="card-grid" id="promptGrid"></div>
+      <div class="feed-block">
+        <div class="feed-head"><h3>اللي شاركوه</h3><span class="count-pill" id="voiceCount">0</span></div>
+        <div class="feed-list" id="voiceFeed"></div>
+      </div>
+    </section>
+
+    <section class="section" id="tasks">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <div><p class="kicker">تطوّع مش تكليف</p><h2>مهام على مزاجكم</h2><p class="section-sub">مفيش مهمة مسنودة لحد من غير ما يوافق. تقدر تتطوّع، تخلص، أو تعتذر في أي وقت.</p></div>
+      </div>
+      <div class="task-toolbar">
+        <div class="task-stats" id="taskStats"></div>
+        <button class="btn btn-mini" type="button" data-action="toggle-task-form" aria-expanded="false" aria-controls="taskForm"><svg class="icon"><use href="#i-plus"></use></svg> أقترح مهمة</button>
+      </div>
+      <form class="inline-form" id="taskForm" hidden>
+        <label for="taskTitle">المهمة</label>
+        <input id="taskTitle" name="taskTitle" type="text" maxlength="90" placeholder="مثال: نختار مكان للقاء الأحد" required>
+        <button class="btn btn-primary btn-mini" type="submit">أضيفها بلا صاحب</button>
+      </form>
+      <div class="task-list" id="taskList"></div>
+    </section>
+
+    <section class="section" id="council">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <div><p class="kicker">رأي كل واحد</p><h2>مجلس لَمّة</h2><p class="section-sub">كل قرار له وصف وتأثير واضحان. واللي القرار بيمسّه لازم يوافق هو بنفسه.</p></div>
+      </div>
+      <div id="councilArea"></div>
+    </section>
+
+    <section class="section" id="joys">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <div><p class="kicker">فرحة باختيار صاحبها</p><h2>إنجازات وزاوية مفضّلة</h2><p class="section-sub">الإنجاز ما بيظهرش إلا لو صاحبه اختار ينشره. ولكل واحد مساحة يكتب فيها اللي بيحبه هو.</p></div>
+      </div>
+      <div class="joy-grid">
+        <div class="joy-card">
+          <div class="joy-icon"><svg class="icon"><use href="#i-medal"></use></svg></div>
+          <h3>إنجازي أنا</h3>
+          <p>اكتب حاجة فخور بيها، وقرّر انتو هتظهر ولا لا.</p>
+          <form id="achievementForm" class="stack-form">
+            <label for="achievementTitle">الإنجاز</label>
+            <input id="achievementTitle" type="text" maxlength="100" placeholder="إنجاز صغير أو كبير" required>
+            <label class="check-row"><input type="checkbox" id="achievementPublish"> <span>أوافق إنه يظهر في لَمّة</span></label>
+            <button class="btn btn-primary btn-mini" type="submit">احفظه</button>
+          </form>
+          <div class="mini-feed" id="achievementFeed"></div>
+        </div>
+        <div class="joy-card joy-card-warm">
+          <div class="joy-icon"><svg class="icon"><use href="#i-heart"></use></svg></div>
+          <h3>اللي بحبه أنا</h3>
+          <p>مساحة لكل واحد يكتب اللي بيحبه، مش اللي غيره بيتوقّع منه.</p>
+          <form id="favoriteForm" class="stack-form">
+            <label for="favoriteText">حاجة تحبها</label>
+            <input id="favoriteText" type="text" maxlength="100" placeholder="اكتب حاجة بتفرحك" required>
+            <label class="check-row"><input type="checkbox" id="favoritePublish"> <span>خلّيها تظهر للعيلة</span></label>
+            <button class="btn btn-primary btn-mini" type="submit">احفظها</button>
+          </form>
+          <div class="mini-feed" id="favoriteFeed"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section share-section" id="share">
+      <div class="share-card">
+        <div class="share-icon"><svg class="icon"><use href="#i-link"></use></svg></div>
+        <div class="share-copy">
+          <p class="kicker">رابط واحد، بيت واحد</p>
+          <h2>شاركه بإيدك</h2>
+          <p>انسخ الرابط أو افتح واتساب وشاركه بنفسك. لَمّة ما بترسلش رسائل لحد.</p>
+        </div>
+        <div class="share-actions">
+          <button class="btn btn-primary" type="button" data-action="copy"><svg class="icon"><use href="#i-copy"></use></svg> انسخ الرابط</button>
+          <button class="btn btn-whatsapp" type="button" data-action="whatsapp">شارك على واتساب <svg class="icon"><use href="#i-arrow"></use></svg></button>
+        </div>
+        <p class="share-hint" id="urlHint"></p>
+      </div>
+    </section>
+
+    <section class="section privacy-section" id="privacy-details">
+      <div class="section-head"><span class="section-num">05</span><div><p class="kicker">الوضوح جزء من الراحة</p><h2>إنتو القرّار</h2><p class="section-sub">القرارات اللي اتاخت، واللي لسه محتاجة خلفية.</p></div></div>
+      <div class="decision-grid" id="decisionGrid"></div>
+      <div class="reset-row">
+        <p><strong>كل حاجة هنا تجريبية ومحفوظة على الجهاز ده فقط.</strong> تقدر تمسحها وتبدأ من أول وجديد.</p>
+        <button class="btn btn-outline" type="button" data-action="reset"><svg class="icon"><use href="#i-reset"></use></svg> إعادة ضبط التجربة</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><span class="brand-mark small" aria-hidden="true"><span></span></span> لَمّة<span class="brand-dot">.</span></div>
+    <p>نموذج عائلي تجريبي · أشخاص وأحداث توضيحية مش حقيقية · لا بيانات عائلية ولا صور.</p>
+    <button class="text-btn" type="button" data-action="open-info">الخصوصية والقرارات</button>
+  </footer>
+
+  <nav class="tabbar" aria-label="تنقّل سريع">
+    <button type="button" class="tab active" data-goto="home"><svg class="icon"><use href="#i-home"></use></svg><span>البيت</span></button>
+    <button type="button" class="tab" data-goto="voices"><svg class="icon"><use href="#i-chat"></use></svg><span>أصوات</span></button>
+    <button type="button" class="tab" data-goto="tasks"><svg class="icon"><use href="#i-list"></use></svg><span>مهام</span></button>
+    <button type="button" class="tab" data-goto="council"><svg class="icon"><use href="#i-council"></use></svg><span>المجلس</span></button>
+    <button type="button" class="tab" data-goto="joys"><svg class="icon"><use href="#i-heart"></use></svg><span>فرحة</span></button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <div class="sheet-backdrop" id="infoSheet" hidden>
+    <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+      <button class="sheet-close icon-btn" type="button" data-action="close-info" aria-label="إغلاق"><svg class="icon"><use href="#i-close"></use></svg></button>
+      <p class="kicker">قبل أي بيانات حقيقية</p>
+      <h2 id="infoTitle">إنتو اللي تقرّروا</h2>
+      <p class="sheet-lead">الاختيارات اللي اتخذتها ظاهرّة هنا، والحد اللي يقدر يوصله النموذج ده.</p>
+      <div id="infoDecisions"></div>
+      <div class="sheet-warning">
+        <svg class="icon"><use href="#i-lock"></use></svg>
+        <p>ما تكتبش أسماء حقيقية ولا تفاصيل دراسة ولا صور هنا قبل ما نتفق على الدخول والخصوصية. كلمة سر مكتوبة في الواجهة مش حماية.</p>
+      </div>
+      <button class="btn btn-primary full" type="button" data-action="close-info">فهمت</button>
+    </section>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
