@@ -1,0 +1,17 @@
+name: Fetch recitation
+on:
+  workflow_dispatch:
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download source MP3
+        run: |
+          curl -L --fail --retry 3 -o recitation.mp3 'https://media.altilawat.com/yaldosry-taraweeh-612.mp3'
+          ls -lh recitation.mp3
+      - name: Upload source MP3
+        uses: actions/upload-artifact@v4
+        with:
+          name: recitation
+          path: recitation.mp3
+          retention-days: 1
