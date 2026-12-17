@@ -19,7 +19,9 @@
     }
     .wrap { width: min(430px, 100%); text-align: center; }
     h1 { margin: 0 0 8px; font-size: 22px; font-weight: 700; letter-spacing: .2px; }
+    h2 { margin: 22px 0 8px; font-size: 18px; font-weight: 700; }
     p { margin: 0 0 18px; color: #c9bab2; font-size: 14px; line-height: 1.9; }
+    hr { border: 0; border-top: 1px solid rgba(242,233,228,.16); margin: 30px 0; }
     video {
       display: block;
       width: 100%;
@@ -45,12 +47,22 @@
 <body>
   <main class="wrap">
     <h1>إبراهيم 🤍</h1>
+    <h2>في الذكرى السنوية</h2>
+    <p>إهداء إلى إيمان، من صور إبراهيم، مع كلمات عن الفراق والاشتياق والدعاء.</p>
+    <video controls playsinline preload="metadata" poster="videos/ibrahim-anniversary-poster.jpg">
+      <source src="videos/ibrahim-anniversary.mp4" type="video/mp4">
+      متصفّحك لا يدعم تشغيل الفيديو.
+    </video>
+    <a class="download" href="videos/ibrahim-anniversary.mp4" download="ibrahim-anniversary.mp4">تنزيل فيديو الذكرى</a>
+
+    <hr>
+    <h2>الفيديو السابق</h2>
     <p>أختك بتكلّمك بصوت مصري قاهري، وفي الآخر تلاوة: كل نفس ذائقة الموت.</p>
     <video controls playsinline preload="metadata" poster="videos/ibrahim-poster.jpg">
       <source src="videos/ibrahim.mp4" type="video/mp4">
       متصفّحك لا يدعم تشغيل الفيديو.
     </video>
-    <a class="download" href="videos/ibrahim.mp4" download="ibrahim.mp4">تنزيل الفيديو</a>
+    <a class="download" href="videos/ibrahim.mp4" download="ibrahim.mp4">تنزيل الفيديو السابق</a>
   </main>
 </body>
 </html>
